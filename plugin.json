@@ -1,0 +1,14 @@
+{
+  "name": "Remove Roofs On Hover",
+  "version": "1.0.0",
+  "contactEmailAddress": "rs3removeroofsonhover@gmail.com",
+  "requiredDependencies": {},
+  "optionalDependencies": {},
+  "requiredPermissions": [],
+  "optionalPermissions": [],
+  "urls": {
+	"github": "https://github.com/caaatah/rs3-remove-roofs-on-hover-plugin"
+  },
+  "hasSettingsIcon": true,
+  "hasRibbonIcon": false
+}
